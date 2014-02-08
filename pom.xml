@@ -71,8 +71,8 @@
     </releases>
   </pluginRepository>
   <pluginRepository>
-    <id>dstovall.org</id>
-    <url>http://dstovall.org/maven2/</url>
+    <id>onejar-maven-plugin.googlecode.com</id>
+    <url>http://onejar-maven-plugin.googlecode.com/svn/mavenrepo</url>
   </pluginRepository>
   </pluginRepositories>
   <build>
@@ -93,12 +93,12 @@
       <plugin>
             <groupId>org.dstovall</groupId>
                 <artifactId>onejar-maven-plugin</artifactId>
-                <version>1.2.1</version>
+                <version>1.4.5</version>
                 <executions>
                     <execution>
                         <configuration>
                             <!-- Optional -->
-                            <onejarVersion>0.96</onejarVersion>
+                            <onejarVersion>0.97</onejarVersion>
                         </configuration>
                         <goals>
                             <goal>one-jar</goal>
